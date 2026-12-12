@@ -1,7 +1,7 @@
 export const config = /*json-start*/{
   "mainAssemblyName": "FruitTD.web.dll",
   "resources": {
-    "hash": "sha256-ANQaqtLPzfBwVnsgdx265CiGH7ZGfFpfQuVIELOtYoc=",
+    "hash": "sha256-vJfNicc3i4lNaIXM59l7jNdqBJroteFLWtmp7ZBKxbQ=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.js"
@@ -15,7 +15,7 @@ export const config = /*json-start*/{
     "wasmNative": [
       {
         "name": "dotnet.native.wasm",
-        "hash": "sha256-6SXD7/PIXpE+pSDIcGKgRF13ODSDGyRNdAkdLWKyxtc="
+        "hash": "sha256-TWGE5gCScWeMveUzd7U9/McwyjdUlCZkRGFDpGCpN4A="
       }
     ],
     "icu": [
@@ -51,12 +51,12 @@ export const config = /*json-start*/{
       {
         "virtualPath": "FruitTD.wasm",
         "name": "FruitTD.wasm",
-        "hash": "sha256-WUTVtbV6wECbyjXFhT4+Y8GcW+wlnN1zmqvU1EQ17yc="
+        "hash": "sha256-2RgSyDkvJz6iY/s18iYWFUE4JqyofgubHvmNR4L1wKw="
       },
       {
         "virtualPath": "FruitTD.web.wasm",
         "name": "FruitTD.web.wasm",
-        "hash": "sha256-CI3N4ER8WrHWUG/IExQb9qAJ0MsdUYgUmAc3asHe1I4="
+        "hash": "sha256-742C4uLRyJmdANq/8HoxixTllS3LUemyF/cot+szzEU="
       },
       {
         "virtualPath": "GodotSharp.wasm",

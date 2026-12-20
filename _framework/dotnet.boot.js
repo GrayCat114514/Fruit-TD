@@ -1,7 +1,7 @@
 export const config = /*json-start*/{
   "mainAssemblyName": "FruitTD.web.dll",
   "resources": {
-    "hash": "sha256-XO9HyqDgAY9u5HTTt5wgZ7t9XYix5tYs+L0Mm2tS0cM=",
+    "hash": "sha256-mWlzzQlSayH7rC9Kz3AxyL1JtwjEyDpCfwgspjGXRJs=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.js"
@@ -15,7 +15,7 @@ export const config = /*json-start*/{
     "wasmNative": [
       {
         "name": "dotnet.native.wasm",
-        "hash": "sha256-TWGE5gCScWeMveUzd7U9/McwyjdUlCZkRGFDpGCpN4A="
+        "hash": "sha256-e7GgX7/vqjOAeXHJXKr+MeaTWdRJcatuksCmQnOn3I8="
       }
     ],
     "icu": [
@@ -51,7 +51,7 @@ export const config = /*json-start*/{
       {
         "virtualPath": "FruitTD.wasm",
         "name": "FruitTD.wasm",
-        "hash": "sha256-B3yidb0LnOwERB2JLnDeKq46kZ6SguD5QMQCM6EFosg="
+        "hash": "sha256-KMSETQC4ztm+swzgAk9Hq9i9skHSR7dwTs2LhrTXt0E="
       },
       {
         "virtualPath": "FruitTD.web.wasm",
